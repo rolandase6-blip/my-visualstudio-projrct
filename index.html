@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div class="avatar" aria-hidden="true">☀️</div>
+      <h1>Weather Dashboard</h1>
+      <p>Search a city to view current weather, temperature, humidity, and wind speed.</p>
+    </header>
+
+    <section class="search-card">
+      <form id="search-form" class="search-form">
+        <label for="city-input">City</label>
+        <div class="search-group">
+          <input id="city-input" type="search" name="city" placeholder="e.g. Jakarta" required />
+          <button type="submit">Search</button>
+        </div>
+      </form>
+
+      <div class="quick-cities" aria-label="Quick city search">
+        <button type="button" data-city="Jakarta">Jakarta</button>
+        <button type="button" data-city="New York">New York</button>
+        <button type="button" data-city="Tokyo">Tokyo</button>
+      </div>
+    </section>
+
+    <section class="weather-card hidden" id="weather-card" aria-live="polite">
+      <div class="weather-header">
+        <div>
+          <p class="city-name" id="city-name"></p>
+          <p class="weather-desc" id="weather-desc"></p>
+        </div>
+        <img id="weather-icon" alt="Weather icon" src="" />
+      </div>
+
+      <div class="temperature" id="temperature"></div>
+      <div class="weather-grid">
+        <div>
+          <strong>Humidity</strong>
+          <p id="humidity"></p>
+        </div>
+        <div>
+          <strong>Wind</strong>
+          <p id="wind"></p>
+        </div>
+        <div>
+          <strong>Feels like</strong>
+          <p id="feels-like"></p>
+        </div>
+        <div>
+          <strong>Pressure</strong>
+          <p id="pressure"></p>
+        </div>
+      </div>
+    </section>
+
+    <p class="note">Tip: Add your OpenWeatherMap API key in <code>script.js</code>.</p>
+  </main>
+</body>
+</html>
